@@ -214,7 +214,7 @@ export function Inventory() {
             <table className="w-full">
               <thead className="bg-zinc-800 border-b border-zinc-700">
                 <tr>
-                  
+
                   <th className="px-6 py-4 text-left text-sm font-semibold text-zinc-400">
                     Producto
                   </th>
